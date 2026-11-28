@@ -2,16 +2,16 @@
 
 ## Required verification
 
-- [ ] `bun install`
-- [ ] `bun run typecheck`
-- [ ] `bun run lint`
-- [ ] `bun run test`
-- [ ] `bun run build`
-- [ ] `bun run test:e2e`
-- [ ] `bun run format:check`
-- [ ] Production preview responds successfully
-- [ ] Desktop and mobile behavior reviewed
-- [ ] Corrupted browser storage reviewed
+- [x] `bun install`
+- [x] `bun run typecheck`
+- [x] `bun run lint`
+- [x] `bun run test`
+- [x] `bun run build`
+- [x] `bun run test:e2e`
+- [x] `bun run format:check`
+- [x] Production preview responds successfully
+- [x] Desktop and mobile behavior reviewed
+- [x] Corrupted browser storage reviewed
 
 ## Known limitations
 
@@ -25,3 +25,6 @@
 ## Release decision
 
 Release approval requires an explicit Owner decision after reviewing the final evidence.
+
+Approved: Owner
+Approval date: 2026-11-28
